@@ -35,6 +35,7 @@ API = "https://api.buffer.com"
 KEY = os.environ.get("BUFFER_API_KEY", "")
 DRY = os.environ.get("DRY_RUN") == "1"
 SITE = "https://focoener.com.br/focomob"
+ANTECEDENCIA = datetime.timedelta(days=14)  # item futuro já fica agendado no Buffer, que publica na hora exata
 
 SERVICOS = {"youtube": "youtube", "tiktok": "tiktok", "google": "googlebusiness"}
 TIPOS = {"youtube": ("reel",), "tiktok": ("reel",), "google": ("reel", "image")}
@@ -96,6 +97,10 @@ def cortar(texto, limite):
 def montar(item, rede, channel_id):
     cap = item.get("caption", "")
     inp = {"channelId": channel_id, "schedulingType": "automatic", "mode": "shareNow", "needsApproval": False}
+    quando = momento(item)
+    if quando > datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=2):
+        inp["mode"] = "customScheduled"
+        inp["dueAt"] = quando.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     ia = bool(item.get("ia"))
     if rede == "youtube":
         titulo = item.get("titulo_youtube") or (cap.strip().splitlines() or ["Focomob"])[0]
@@ -133,16 +138,24 @@ def estado_remoto():
         return None
 
 
+def momento(item):
+    return datetime.datetime.fromisoformat((item.get("date_redes") or item["date"]).replace("Z", "+00:00"))
+
+
 def pendentes(queue, state, agora):
     for item in queue:
         if not item.get("approved"):
             continue
-        quando = item.get("date_redes") or item["date"]
-        if datetime.datetime.fromisoformat(quando.replace("Z", "+00:00")) > agora:
+        quando = momento(item)
+        if quando > agora + ANTECEDENCIA:
             continue
         for rede in item.get("redes", []):
-            if state.get(item["id"], {}).get(rede, {}).get("status") not in ("sent", "error", "incerto"):
-                yield item, rede
+            reg = state.get(item["id"], {}).get(rede, {})
+            if reg.get("status") in ("sent", "error", "incerto"):
+                continue
+            if reg.get("post_id") and quando > agora:  # já agendado: só confere depois da hora (poupa a cota da API)
+                continue
+            yield item, rede
 
 
 def conferir(reg, tentativas=30, espera=10):
@@ -192,9 +205,10 @@ def main():
     fila = list(pendentes(queue, state, datetime.datetime.now(datetime.timezone.utc)))
 
     por_servico = {}
-    for c in canais():
-        if not c["isDisconnected"]:
-            por_servico.setdefault(c["service"], []).append(c["id"])
+    if any(not state.get(i["id"], {}).get(r, {}).get("post_id") for i, r in fila):
+        for c in canais():
+            if not c["isDisconnected"]:
+                por_servico.setdefault(c["service"], []).append(c["id"])
 
     errors = 0
     for item, rede in fila:
@@ -221,6 +235,10 @@ def main():
                 reg.update(post_id=res["post"]["id"], status=res["post"]["status"],
                            enviado_em=datetime.datetime.now(datetime.timezone.utc).isoformat())
                 save(STATE_PATH, state)  # grava o id já, para nunca criar o mesmo post duas vezes
+            if momento(item) > datetime.datetime.now(datetime.timezone.utc):
+                print(f"[agendado] {nome} para {momento(item).isoformat()}")
+                save(STATE_PATH, state)
+                continue
             conferir(reg)
             print(f"[{reg['status']}] {nome} {reg.get('link') or ''}")
         except Exception as e:
