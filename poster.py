@@ -115,7 +115,7 @@ def main():
         # horário exato do próximo item aprovado que vence dentro de WAIT_MIN minutos, para publicar pontualmente.
         agora = datetime.datetime.now(datetime.timezone.utc)
         proximos = [datetime.datetime.fromisoformat(i["date"].replace("Z", "+00:00")) for i in queue
-                    if i.get("approved") and not state.get(i["id"], {}).get("posted")]
+                    if i.get("approved") and i.get("instagram", True) and not state.get(i["id"], {}).get("posted")]
         proximos = [d for d in proximos if agora < d <= agora + datetime.timedelta(minutes=esperar_ate_min)]
         if proximos:
             alvo = min(proximos)
@@ -129,6 +129,8 @@ def main():
         if entry.get("posted"):
             continue
         if not item.get("approved"):  # regra do José: nada é publicado sem aprovação explícita dele
+            continue
+        if not item.get("instagram", True):  # acervo repostado só nas outras redes (já está no Instagram)
             continue
         if datetime.datetime.fromisoformat(item["date"].replace("Z", "+00:00")) > now:
             continue
