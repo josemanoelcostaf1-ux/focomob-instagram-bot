@@ -1,0 +1,28 @@
+name: Baixar Reels do acervo
+
+on:
+  workflow_dispatch:
+    inputs:
+      itens:
+        description: "codigo=nome separados por espaço"
+        required: true
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python baixar_acervo.py $ITENS
+        env:
+          ITENS: ${{ inputs.itens }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: acervo
+          path: acervo/
+          retention-days: 1
