@@ -122,6 +122,8 @@
   },
   {
     "id": "reel-recarga-nao-iniciou-2026-12-01",
+    "redes": ["youtube", "tiktok", "google"],
+    "date_redes": "2026-12-03T12:45:03Z",
     "date": "2026-12-01T17:42:17Z",
     "type": "reel",
     "media": "media/reel-recarga-nao-iniciou-2026-12-01.mp4",
