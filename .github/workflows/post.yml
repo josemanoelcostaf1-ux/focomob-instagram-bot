@@ -35,12 +35,19 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
 
+      - name: Replicar no YouTube, TikTok e Perfil do Google (Buffer)
+        if: always()
+        run: python buffer_poster.py
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+
       - name: Salvar estado das publicações
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add state.json
+          if [ -f state_redes.json ]; then git add state_redes.json; fi
           git diff --cached --quiet || git commit -m "Atualiza estado das publicações"
           # outras execuções/commits podem ter entrado: reintegra e tenta de novo, para nunca perder o registro
           for i in 1 2 3 4 5; do

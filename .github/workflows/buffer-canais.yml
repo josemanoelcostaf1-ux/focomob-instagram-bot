@@ -1,0 +1,17 @@
+name: Conferir canais do Buffer
+
+on:
+  workflow_dispatch: {} # só lista os canais conectados; não publica nada
+
+jobs:
+  canais:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python buffer_poster.py --canais
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}

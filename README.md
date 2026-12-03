@@ -11,6 +11,12 @@ via GitHub Actions (confere a cada 15 minutos). Mesmo padrão do robô do Seu Z�
 - `refresh_token.py` (segundas, 03h de Fortaleza): renova o token (~60 dias) e grava no secret `IG_ACCESS_TOKEN`.
 - As mídias ficam em `media/` e a Meta as baixa de `raw.githubusercontent.com` — por isso o repositório precisa ser **público**.
 
+## YouTube, TikTok e Perfil do Google (via Buffer)
+`buffer_poster.py` replica a mesma fila nas outras redes. Só sai item com `"approved": true` **e** `"redes": ["youtube","tiktok","google"]`.
+Campos opcionais e funcionamento: ver o topo do arquivo. Estado em `state_redes.json`; um item com status `error` ou `incerto`
+não é repetido sozinho (confira na rede e apague o registro para tentar de novo). Secret: `BUFFER_API_KEY`
+(chave com permissão de escrever posts e ler conta). Conferir canais: workflow "Conferir canais do Buffer".
+
 ## O que só o José pode fazer (login/tokens — o Claude não digita senha nem token)
 1. **Conta do Instagram da Focomob**: tem que ser *Profissional* (Comercial ou Criador). Em Configurações > Tipo de conta.
 2. **App da Meta** (developers.facebook.com): usar o app "Automação Seu Zé" ou criar um novo ("Automação Focomob"),
