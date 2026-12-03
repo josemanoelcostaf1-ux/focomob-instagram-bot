@@ -103,5 +103,22 @@
       "status": "scheduled",
       "enviado_em": "2026-12-03T12:55:32.468003+00:00"
     }
+  },
+  "acervo-emergencia-2026-12-17": {
+    "youtube": {
+      "post_id": "6b119bc70d0c71d806749256",
+      "status": "scheduled",
+      "enviado_em": "2026-12-03T16:41:43.667672+00:00"
+    },
+    "tiktok": {
+      "post_id": "6b119bc73492fe7ac0c5ee5d",
+      "status": "scheduled",
+      "enviado_em": "2026-12-03T16:41:44.037593+00:00"
+    },
+    "google": {
+      "post_id": "6b119bc8cdbf63cbfa275d27",
+      "status": "scheduled",
+      "enviado_em": "2026-12-03T16:41:44.336795+00:00"
+    }
   }
 }
