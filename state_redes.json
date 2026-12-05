@@ -39,18 +39,21 @@
   "reel-carregador-nao-manda-2026-10-15": {
     "youtube": {
       "post_id": "6b1166bca4f6933b6cb83ef1",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T12:55:24.867799+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T12:55:24.867799+00:00",
+      "link": "https://www.youtube.com/shorts/nXGeTzHVM14"
     },
     "tiktok": {
       "post_id": "6b1166bda4f6933b6cb83f50",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T12:55:25.480981+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T12:55:25.480981+00:00",
+      "link": "https://tiktok.com/@focomob/video/7715835751199558919"
     },
     "google": {
       "post_id": "6b1166bd50865cf05737c1e5",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T12:55:25.906848+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T12:55:25.906848+00:00",
+      "link": "https://local.google.com/place?id=11523545817449332873&use=posts&lpsid=CAIQACoeChxtc3BfaDpmLWd0NHBlcENOUTU5N0stUXk3enNn"
     }
   },
   "reel-eletrico-pega-mais-fogo-2026-10-22": {
@@ -119,6 +122,23 @@
       "post_id": "6b119bc8cdbf63cbfa275d27",
       "status": "scheduled",
       "enviado_em": "2026-12-03T16:41:44.336795+00:00"
+    }
+  },
+  "acervo-painel-2026-12-19": {
+    "youtube": {
+      "post_id": "6b14456ad6128a66acc56fd9",
+      "status": "scheduled",
+      "enviado_em": "2026-12-05T17:10:02.459778+00:00"
+    },
+    "tiktok": {
+      "post_id": "6b14456bb72dcf877c515800",
+      "status": "scheduled",
+      "enviado_em": "2026-12-05T17:10:03.978775+00:00"
+    },
+    "google": {
+      "post_id": "6b14456cb72dcf877c515878",
+      "status": "scheduled",
+      "enviado_em": "2026-12-05T17:10:04.487608+00:00"
     }
   }
 }
