@@ -22,18 +22,21 @@
   "reel-motorista-sabe-fazer-conta-2026-10-17": {
     "youtube": {
       "post_id": "6b1166b90486f6e453ee96e4",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T12:55:22.012724+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T12:55:22.012724+00:00",
+      "link": "https://www.youtube.com/shorts/eq9ons8b-Yk"
     },
     "tiktok": {
       "post_id": "6b1166bab513ce208718fe57",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T12:55:22.717746+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T12:55:22.717746+00:00",
+      "link": "https://tiktok.com/@focomob/video/7717692528375401748"
     },
     "google": {
       "post_id": "6b1166bb0486f6e453ee9fc8",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T12:55:23.597177+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T12:55:23.597177+00:00",
+      "link": "https://local.google.com/place?id=11523545817449332873&use=posts&lpsid=CAIQACoeChxtc3BfaDphVVNiOHMybU15WVpqU0ZQaWp0ZUZB"
     }
   },
   "reel-carregador-nao-manda-2026-10-15": {
