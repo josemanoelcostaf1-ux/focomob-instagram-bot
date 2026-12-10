@@ -167,18 +167,21 @@
   "reel-tartaruga-dolphin-mini-2026-12-10": {
     "youtube": {
       "post_id": "6b1af40a852692b83dff04ff",
-      "status": "scheduled",
-      "enviado_em": "2026-12-10T18:48:42.804918+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-10T18:48:42.804918+00:00",
+      "link": "https://www.youtube.com/watch?v=xrfsQXqzjp0"
     },
     "tiktok": {
       "post_id": "6b1af40b852692b83dff0501",
-      "status": "scheduled",
-      "enviado_em": "2026-12-10T18:48:43.492446+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-10T18:48:43.492446+00:00",
+      "link": "https://tiktok.com/@focomob/video/7717767660683021620"
     },
     "google": {
       "post_id": "6b1af40b200229e2e5b302b9",
-      "status": "scheduled",
-      "enviado_em": "2026-12-10T18:48:44.044272+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-10T18:48:44.044272+00:00",
+      "link": "https://local.google.com/place?id=11523545817449332873&use=posts&lpsid=CAIQACoeChxtc3BfaDpsYXRUdl95TnBoYkxWMWRiZWxwWURB"
     }
   }
 }
