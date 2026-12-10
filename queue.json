@@ -24,7 +24,11 @@
   },
   {
     "id": "reel-motorista-sabe-fazer-conta-2026-10-17",
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "date_redes": "2026-12-10T15:00:00Z",
     "titulo_youtube": "Motorista de app: a conta do carro elétrico",
     "date": "2026-10-17T15:00:00Z",
@@ -36,7 +40,11 @@
   },
   {
     "id": "reel-carregador-nao-manda-2026-10-15",
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "date_redes": "2026-12-05T15:00:00Z",
     "titulo_youtube": "Todo carro carrega em 5 minutos? Quem manda é o carro",
     "date": "2026-10-15T15:00:00Z",
@@ -48,7 +56,11 @@
   },
   {
     "id": "reel-eletrico-pega-mais-fogo-2026-10-22",
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "date_redes": "2026-12-08T15:00:00Z",
     "titulo_youtube": "Carro elétrico pega mais fogo que carro a combustão?",
     "date": "2026-10-22T17:10:24.379Z",
@@ -69,7 +81,11 @@
   },
   {
     "id": "reel-seal-x-911-2026-10-29",
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "date_redes": "2026-12-12T15:00:00Z",
     "titulo_youtube": "BYD Seal x Porsche 911: quem larga na frente?",
     "ia": true,
@@ -126,7 +142,11 @@
   },
   {
     "id": "reel-clube-ceo-2026-11-04",
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "date_redes": "2026-12-15T15:00:00Z",
     "titulo_youtube": "Clube Focomob: 1 cupom a cada 10 recargas",
     "ia": true,
@@ -139,7 +159,11 @@
   },
   {
     "id": "reel-recarga-nao-iniciou-2026-12-01",
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "date_redes": "2026-12-03T12:45:03Z",
     "date": "2026-12-01T17:42:17Z",
     "type": "reel",
@@ -195,7 +219,11 @@
     "media": "media/acervo-painel-2026-12-19.mp4",
     "cover": "media/capa-acervo-painel-2026-12-19.jpg",
     "instagram": false,
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "titulo_youtube": "Nosso novo painel de controle das recargas | Focomob",
     "caption": "O que acharam do nosso novo painel de controle das recargas? ⚡\n\n#Focomob #CarroElétrico #MobilidadeElétrica #Eletroposto #Inovação",
     "approved": true
@@ -207,7 +235,11 @@
     "media": "media/acervo-amigo-2026-12-22.mp4",
     "cover": "media/capa-acervo-amigo-2026-12-22.jpg",
     "instagram": false,
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "titulo_youtube": "Manda para o amigo que fala mal do carro elétrico",
     "caption": "Manda para aquele teu amigo que vive falando mal do carro elétrico ⚡️\n\n#Focomob #CarroElétrico #MobilidadeElétrica",
     "approved": true
@@ -219,9 +251,28 @@
     "media": "media/acervo-painel3d-2027-01-02.mp4",
     "cover": "media/capa-acervo-painel3d-2027-01-02.jpg",
     "instagram": false,
-    "redes": ["youtube", "tiktok", "google"],
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
     "titulo_youtube": "Painel de controle em 3D do eletroposto | Focomob",
     "caption": "Inovação é um dos nossos pilares 💡🔋🚀\n\n#Focomob #CarroElétrico #MobilidadeElétrica #Eletroposto #Inovação",
+    "approved": true
+  },
+  {
+    "id": "reel-tartaruga-dolphin-mini-2026-12-10",
+    "date": "2026-12-10T20:00:00Z",
+    "type": "reel",
+    "media": "media/reel-tartaruga-dolphin-mini-2026-12-10.mp4",
+    "cover": "media/capa-reel-tartaruga-dolphin-mini-2026-12-10.jpg",
+    "redes": [
+      "youtube",
+      "tiktok",
+      "google"
+    ],
+    "titulo_youtube": "Tartaruga no painel do Dolphin Mini: o que significa",
+    "caption": "Apareceu uma tartaruga no painel do seu Dolphin Mini? 🐢\n\nEsse alerta indica que a bateria superaqueceu. O carro reduz a força para se proteger.\n\n✅ Estacione assim que for seguro\n✅ Espere a bateria resfriar um pouco\n✅ Vá direto à concessionária\n🚨 Em casos mais graves, chame o reboque\n\nÉ um problema raro, mas atenção redobrada para quem roda muitas horas por dia no calor.\n\nJá aconteceu com você? Conta nos comentários.\n\n#Focomob #BYD #DolphinMini #CarroEletrico #MobilidadeEletrica #MotoristaDeAplicativo #Fortaleza",
     "approved": true
   }
 ]
