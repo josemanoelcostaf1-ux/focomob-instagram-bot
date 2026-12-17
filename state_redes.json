@@ -122,18 +122,21 @@
   "acervo-emergencia-2026-12-17": {
     "youtube": {
       "post_id": "6b119bc70d0c71d806749256",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T16:41:43.667672+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T16:41:43.667672+00:00",
+      "link": "https://www.youtube.com/shorts/0rv9JLWgOgU"
     },
     "tiktok": {
       "post_id": "6b119bc73492fe7ac0c5ee5d",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T16:41:44.037593+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T16:41:44.037593+00:00",
+      "link": "https://tiktok.com/@focomob/video/7720290373179936020"
     },
     "google": {
       "post_id": "6b119bc8cdbf63cbfa275d27",
-      "status": "scheduled",
-      "enviado_em": "2026-12-03T16:41:44.336795+00:00"
+      "status": "sent",
+      "enviado_em": "2026-12-03T16:41:44.336795+00:00",
+      "link": "https://local.google.com/place?id=11523545817449332873&use=posts&lpsid=CAIQACoeChxtc3BfaDpmWnRPemx4VjBTWE1PUjE3Mm5jMkxB"
     }
   },
   "acervo-painel-2026-12-19": {
