@@ -92,6 +92,8 @@ def build_container(item):
     t, cap = item["type"], item.get("caption", "")
     if t == "reel":
         extra = {"cover_url": url(item["cover"])} if item.get("cover") else {}  # capa validada (imagem em media/)
+        if item.get("ia"):  # rótulo "informações de IA" do Instagram
+            extra["is_ai_generated"] = "true"
         return call("POST", f"{IG_USER_ID}/media", media_type="REELS", video_url=url(item["media"]), caption=cap, share_to_feed="true", **extra)["id"]
     if t == "image":
         return call("POST", f"{IG_USER_ID}/media", image_url=url(item["media"]), caption=cap)["id"]
@@ -156,6 +158,10 @@ def main():
             print(f"[OK] {item['id']} publicado (media {res.get('id')})")
             if not DRY:
                 save(STATE_PATH, state)  # grava já, para o passo seguinte do workflow enviar o estado sem demora
+                try:  # só conferência: se falhar, o post já está no ar e registrado
+                    print("  conferência:", call("GET", res["id"], fields="permalink,media_type,is_ai_generated"))
+                except Exception as e:
+                    print(f"  [aviso] não consegui conferir o post: {scrub(str(e))}")
         except Exception as e:  # um erro não derruba o resto da fila, mas o job termina vermelho
             errors += 1
             entry["last_error"] = scrub(str(e))[:500]
