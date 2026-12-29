@@ -272,5 +272,15 @@
       "status": "scheduled",
       "enviado_em": "2026-12-29T20:30:45.999723+00:00"
     }
+  },
+  "mot06-carro-gelado": {
+    "youtube": {
+      "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+    },
+    "tiktok": {
+      "post_id": "6b34272e131484acae2e35ca",
+      "status": "scheduled",
+      "enviado_em": "2026-12-29T21:33:34.229578+00:00"
+    }
   }
 }
