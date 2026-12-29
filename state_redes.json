@@ -286,11 +286,6 @@
   "mot18-cunhado": {
     "youtube": {
       "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
-    },
-    "tiktok": {
-      "post_id": "6b343b07f825697b227a5d8f",
-      "status": "scheduled",
-      "enviado_em": "2026-12-29T22:58:15.340795+00:00"
     }
   }
 }
