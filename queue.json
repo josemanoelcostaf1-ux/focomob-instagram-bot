@@ -372,5 +372,20 @@
     "ia": true,
     "caption": "Óleo do motor, vela, correia dentada, escapamento: procura no seu elétrico e não acha.\n\nEle tem bem menos peças em movimento, e o freio costuma gastar menos.\n\nRevisão continua existindo: pneu, suspensão, fluido de freio e arrefecimento.\n\nDe qual troca você não sente falta?\n\n#Focomob #CarroElétrico #ManutençãoAutomotiva #MobilidadeElétrica #Fortaleza",
     "approved": true
+  },
+  {
+    "id": "mot10-carro-tomada",
+    "date": "2027-01-27T15:00:00Z",
+    "type": "reel",
+    "media": "media/mot10-carro-tomada.mp4",
+    "cover": "media/capa-mot10-carro-tomada.jpg",
+    "redes": [
+      "youtube",
+      "tiktok"
+    ],
+    "titulo_youtube": "A tomada é o carro: o que é V2L",
+    "ia": true,
+    "caption": "Seu elétrico pode ser a tomada do churrasco 🔌\n\nCom V2L e o adaptador certo, ele liga TV, ventilador e notebook, dentro da potência do adaptador.\n\nNem todo modelo tem: veja no manual e confirme se o adaptador veio com o seu.\n\nO que você ligaria primeiro?\n\n#Focomob #CarroElétrico #V2L #MobilidadeElétrica #Fortaleza",
+    "approved": true
   }
 ]
