@@ -312,5 +312,20 @@
     "media": "media/story-clube-fim-do-mes-2026-12-27.mp4",
     "redes": [],
     "approved": true
+  },
+  {
+    "id": "mot01-dentro-do-carro",
+    "date": "2026-12-30T15:00:00Z",
+    "type": "reel",
+    "media": "media/mot01-dentro-do-carro.mp4",
+    "cover": "media/capa-mot01-dentro-do-carro.jpg",
+    "redes": [
+      "youtube",
+      "tiktok"
+    ],
+    "titulo_youtube": "Pode ficar dentro do carro elétrico carregando?",
+    "ia": true,
+    "caption": "Você espera dentro ou fora do carro?\n\nO manual do BYD Dolphin SE recomenda que ninguém permaneça no veículo durante a recarga (p. 68). É recomendação, sem motivo explicado no texto.\n\nQuem usa marca-passo ou outro aparelho médico deve confirmar antes com o fabricante do aparelho.\n\nEm outros modelos, veja o manual.\n\nConta aqui: você fica ou sai?\n\n#Focomob #CarroElétrico #RecargaVeicular #MobilidadeElétrica #Fortaleza",
+    "approved": true
   }
 ]
