@@ -247,19 +247,6 @@
       "link": "https://tiktok.com/@focomob/video/7722873649962978581"
     }
   },
-  "mot01-dentro-do-carro": {
-    "youtube": {
-      "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
-      "post_id": "6b336beb28d8733306f51aff",
-      "status": "scheduled",
-      "enviado_em": "2026-12-29T08:14:35.862815+00:00"
-    },
-    "tiktok": {
-      "post_id": "6b330693f01cea63a0c1db7c",
-      "status": "scheduled",
-      "enviado_em": "2026-12-29T01:02:12.147185+00:00"
-    }
-  },
   "mot02-carrega-andando": {
     "youtube": {
       "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
