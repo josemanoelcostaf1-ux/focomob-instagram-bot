@@ -327,5 +327,20 @@
     "ia": true,
     "caption": "Você espera dentro ou fora do carro?\n\nO manual do BYD Dolphin SE recomenda que ninguém permaneça no veículo durante a recarga (p. 68). É recomendação, sem motivo explicado no texto.\n\nQuem usa marca-passo ou outro aparelho médico deve confirmar antes com o fabricante do aparelho.\n\nEm outros modelos, veja o manual.\n\nConta aqui: você fica ou sai?\n\n#Focomob #CarroElétrico #RecargaVeicular #MobilidadeElétrica #Fortaleza",
     "approved": true
+  },
+  {
+    "id": "mot02-carrega-andando",
+    "date": "2027-01-04T15:00:00Z",
+    "type": "reel",
+    "media": "media/mot02-carrega-andando.mp4",
+    "cover": "media/capa-mot02-carrega-andando.jpg",
+    "redes": [
+      "youtube",
+      "tiktok"
+    ],
+    "titulo_youtube": "Carro elétrico carrega andando?",
+    "ia": true,
+    "caption": "Elétrico se carrega andando?\n\nEle recupera uma parte da energia quando desacelera, e isso ajuda na autonomia. Mas não enche a bateria sozinho.\n\nOs vídeos de Tesla puxando gerador a diesel foram checados por duas agências de checagem: feitos com inteligência artificial.\n\nVocê já recebeu algum desses?\n\n#Focomob #CarroElétrico #FrenagemRegenerativa #MobilidadeElétrica #Fortaleza",
+    "approved": true
   }
 ]
