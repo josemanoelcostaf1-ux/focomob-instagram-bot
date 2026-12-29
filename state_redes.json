@@ -262,5 +262,15 @@
       "status": "scheduled",
       "enviado_em": "2026-12-29T01:02:13.103183+00:00"
     }
+  },
+  "mot05-som-do-eletrico": {
+    "youtube": {
+      "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
+    },
+    "tiktok": {
+      "post_id": "6b3418758c7ad6599ff049e4",
+      "status": "scheduled",
+      "enviado_em": "2026-12-29T20:30:45.999723+00:00"
+    }
   }
 }
