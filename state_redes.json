@@ -249,7 +249,10 @@
   },
   "mot01-dentro-do-carro": {
     "youtube": {
-      "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+      "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
+      "post_id": "6b336beb28d8733306f51aff",
+      "status": "scheduled",
+      "enviado_em": "2026-12-29T08:14:35.862815+00:00"
     },
     "tiktok": {
       "post_id": "6b330693f01cea63a0c1db7c",
@@ -259,7 +262,10 @@
   },
   "mot02-carrega-andando": {
     "youtube": {
-      "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day."
+      "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
+      "post_id": "6b336bec28d8733306f51b00",
+      "status": "scheduled",
+      "enviado_em": "2026-12-29T08:14:36.557018+00:00"
     },
     "tiktok": {
       "post_id": "6b33069587798c4a5e6a53ae",
