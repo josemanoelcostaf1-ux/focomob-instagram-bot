@@ -342,5 +342,20 @@
     "ia": true,
     "caption": "Elétrico se carrega andando?\n\nEle recupera uma parte da energia quando desacelera, e isso ajuda na autonomia. Mas não enche a bateria sozinho.\n\nOs vídeos de Tesla puxando gerador a diesel foram checados por duas agências de checagem: feitos com inteligência artificial.\n\nVocê já recebeu algum desses?\n\n#Focomob #CarroElétrico #FrenagemRegenerativa #MobilidadeElétrica #Fortaleza",
     "approved": true
+  },
+  {
+    "id": "mot05-som-do-eletrico",
+    "date": "2027-01-11T15:00:00Z",
+    "type": "reel",
+    "media": "media/mot05-som-do-eletrico.mp4",
+    "cover": "media/capa-mot05-som-do-eletrico.jpg",
+    "redes": [
+      "youtube",
+      "tiktok"
+    ],
+    "titulo_youtube": "Que som é esse que o carro elétrico faz?",
+    "ia": true,
+    "caption": "Nave espacial, geladeira ou fantasma?\n\nO som que o elétrico faz devagar é de propósito: serve para avisar quem está a pé.\n\nNo BYD Dolphin SE, ele cresce até 20 km/h e some acima de 30 km/h.\n\nConta aqui o que o seu parece 👇\n\n#Focomob #CarroElétrico #BYDDolphin #MobilidadeElétrica #Fortaleza",
+    "approved": true
   }
 ]
