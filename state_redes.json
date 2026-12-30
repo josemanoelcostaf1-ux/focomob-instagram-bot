@@ -250,29 +250,6 @@
       "link": "https://tiktok.com/@focomob/video/7722873649962978581"
     }
   },
-  "mot02-carrega-andando": {
-    "youtube": {
-      "last_error": "LimitReachedError: You have already scheduled the maximum number of posts YouTube allows in a day (0). Please consider scheduling this post for another day.",
-      "post_id": "6b336bec28d8733306f51b00",
-      "status": "scheduled",
-      "enviado_em": "2026-12-29T08:14:36.557018+00:00"
-    },
-    "tiktok": {
-      "post_id": "6b33069587798c4a5e6a53ae",
-      "status": "scheduled",
-      "enviado_em": "2026-12-29T01:02:13.103183+00:00"
-    }
-  },
-  "mot05-som-do-eletrico": {
-    "youtube": {
-      "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
-    },
-    "tiktok": {
-      "post_id": "6b3418758c7ad6599ff049e4",
-      "status": "scheduled",
-      "enviado_em": "2026-12-29T20:30:45.999723+00:00"
-    }
-  },
   "mot06-carro-gelado": {
     "youtube": {
       "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
@@ -293,16 +270,6 @@
       "status": "sent",
       "enviado_em": "2026-12-29T23:03:09.870365+00:00",
       "link": "https://tiktok.com/@focomob/video/7724865505844120850"
-    }
-  },
-  "mot11-sai-na-frente": {
-    "youtube": {
-      "last_error": "InvalidInputError: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan."
-    },
-    "tiktok": {
-      "post_id": "6b35474b6fcef7f14c1935c0",
-      "status": "scheduled",
-      "enviado_em": "2026-12-30T18:02:51.408778+00:00"
     }
   }
 }
