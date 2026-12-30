@@ -99,7 +99,11 @@
   "mot08-pecas-que-nao-tem": {},
   "mot10-carro-tomada": {},
   "mot09-tipos-na-recarga": {},
-  "mot06-carro-gelado": {},
+  "mot06-carro-gelado": {
+    "posted": true,
+    "media_id": "18085787102385406",
+    "posted_at": "2026-12-30T18:02:07.827128+00:00"
+  },
   "mot15-frases-do-passageiro": {},
   "mot17-uber-electric": {},
   "mot11-sai-na-frente": {},
