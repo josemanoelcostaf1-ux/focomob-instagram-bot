@@ -519,5 +519,13 @@
     "redes": [],
     "ia": true,
     "approved": true
+  },
+  {
+    "id": "story-cupons-clube-2027-01-01",
+    "date": "2027-01-02T01:41:09Z",
+    "type": "story",
+    "media": "media/story-cupons-clube-2027-01-01.jpg",
+    "redes": [],
+    "approved": true
   }
 ]
